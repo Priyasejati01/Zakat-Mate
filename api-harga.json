@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "sumber": "BAZNAS",
-  "waktu_update": "2026-11-28T13:37:00Z",
+  "sumber": "BAZNAS (SK Ketetapan Nisab & Zakat Fitrah)",
+  "waktu_update": "2026-12-02T09:57:00+07:00",
   "data": {
     "nisabPenghasilanTahun": 91681728,
     "nisabPenghasilanBulan": 7640144,
     "nisabEmasGram": 85,
     "nisabPerakGram": 595,
-    "hargaEmas": 2900000,
-    "hargaPerak": 25500,
-    "hargaBeras": 20000,
+    "hargaEmas": 1078609,
+    "hargaPerak": 15000,
+    "hargaBeras": 18800,
     "takaranFitrah": 2.5,
-    "nominalFitrah": 50000
+    "nominalFitrah": 47000
   }
 }
